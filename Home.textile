@@ -1,1 +1,1 @@
-Welcome to the metric_fu wiki!
+"metric_fu at rubyforge":http://metric-fu.rubyforge.org/
