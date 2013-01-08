@@ -10,7 +10,7 @@ If possible, please include the following information when [reporting an issue](
 * Ruby version with patch level.  And if you're using rvm, rbenv, etc.
 * Clearly-written steps to reproduce the issue (i.e. "Show me how to show myself." ), including:
     * Command line parameters used, if any
-    * Code in your Gemfile, if any
+    * gem code in your Gemfile, if any. Gemfile.lock, if possible
     * Any configuration you've made
     * Nature of reported defect (e.g. no graph for Saikuro, not "It doesn't work."). Is it intermittent?
     * Any error messages (including stacktrace, i.e. ""Show me the error.")
