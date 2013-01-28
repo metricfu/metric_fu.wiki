@@ -1,4 +1,4 @@
-specifically looking at dependencies that may interfere
+specifically looking at dependencies that may interfere. (bolded ones are what is currently configured)
 
 |_. gem |_. version |_. RubyParser |_. sexp_processor |_. other possible |
 | *japgollay-Saikuro* | 1.1.1.0 | -- | -- |
