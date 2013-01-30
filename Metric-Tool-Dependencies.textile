@@ -6,7 +6,7 @@ specifically looking at dependencies that may interfere. (bolded ones are what i
 | *rcov* | 0.9.11 | -- | -- | -- |
 | *metric_fu-roodi* | 2.2.0 | >= 0 | -- | -- |
 | *flay* | 2.0.1 | ~> 3.0 | ~> 4.0 | -- |
-| *reek* | 1.3 | ~> 3.0.4 | >= 0 | ruby2ruby ~> 2.0.0 |
+| *reek* | 1.3 | ~> 3.0.4 | >= 0 | ruby2ruby ~> 2.0.0 (but 2.0.1 requires rp 3.0, 2.0.2 requires 3.1) |
 | *churn* | 0.0.28 | ~> 3.0 | ~> 4.1 | --|
 | *flog* | 3.2.0 | >~ 3.0.0 | ~> 4.0 | hoe |
 | flog | 3.2.2 | > 3.1.0, ~> 3.1 | ~> 4.0 | hoe |
