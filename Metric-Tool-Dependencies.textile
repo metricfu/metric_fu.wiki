@@ -11,4 +11,4 @@ specifically looking at dependencies that may interfere. (bolded ones are what i
 | *flog* | 3.2.0 | >~ 3.0.0 | ~> 4.0 | hoe |
 | flog | 3.2.2 | > 3.1.0, ~> 3.1 | ~> 4.0 | hoe |
 
-an flog 3.2.0 seems to call RubyParser.new.process with three arguments when RubyParser 3.0.4 only takes two. (The third, timeout, was added in September 2012)
+and flog 3.2.0 seems to call RubyParser.new.process with three arguments when RubyParser 3.0.4 only takes two. (The third, timeout, was added in September 2012)
