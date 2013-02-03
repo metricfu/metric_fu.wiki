@@ -4,7 +4,7 @@ specifically looking at dependencies that may interfere. (bolded ones are what i
 | *japgollay-Saikuro* | 1.1.1.0 | -- | -- |
 | *rails_best_practices* | 1.13.2 | -- | -- | -- |
 | *rcov* | 0.9.11 | -- | -- | -- |
-| *metric_fu-roodi* | 2.2.0 | >= 0 | -- | -- |
+| *metric_fu-roodi* | 2.2.1 | >= 0 | -- | -- |
 | *flay* | 2.0.1 | ~> 3.0 | ~> 4.0 | -- |
 | *churn* | 0.0.28 | ~> 3.0 | ~> 4.1 | --|
 | *flog* | 3.2.2 | > 3.1.0, ~> 3.1 | ~> 4.0 | hoe |
