@@ -18,6 +18,7 @@ For each metric
 * Formatter
 * Analyzer
 * Grapher
+* Reporter (uses a template)
 
 Code parser / analyzer / s-expression processor to get metric location and line number
 
@@ -32,3 +33,15 @@ Code parser / analyzer / s-expression processor to get metric location and line 
 3) Prepare a report for each metric, including a graph if so configured. This uses historical runs of metric_fu
 
 4) Optionally open a browser window
+
+## Important classes in MetricFu
+
+* MetricFu::Generator
+  * :emit should take care of running the metric tool and gathering its output.
+  * :analyze should take care of manipulating the output from :emit and making it possible to store it in a programmatic way.
+  * :to_h should provide a hash representation of the output from analyze ready to be serialized into yaml at some point.
+* MetricFu::Configuration
+* MetricFu::Report
+  * :generate_report
+* MetricFu::Grapher
+* MetricFu::Hotspot
