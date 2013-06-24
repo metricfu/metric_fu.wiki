@@ -1,3 +1,0 @@
-"old configuration information about metric_fu at rubyforge":http://metric-fu.rubyforge.org/
-
-"All Pages":wiki/_pages
