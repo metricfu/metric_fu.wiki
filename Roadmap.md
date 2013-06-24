@@ -41,7 +41,17 @@ Code parser / analyzer / s-expression processor to get metric location and line 
   * :analyze should take care of manipulating the output from :emit and making it possible to store it in a programmatic way.
   * :to_h should provide a hash representation of the output from analyze ready to be serialized into yaml at some point.
 * MetricFu::Configuration
+  * :add_metric(metric_name_as_symbol)
+  * :add_graph(metric_name_as_symbol)
+  * :configure_metric(metric_name_as_symbol, options_hash)
 * MetricFu::Report
   * :generate_report
+* MetricFu::Template
+  * :report
 * MetricFu::Grapher
+* MetricFu::Graph
+  * :add(graph_type, graph engine)
+  * :generate
 * MetricFu::Hotspot
+  * :generate_records
+* MetricFu::HotspotAnalyzer
