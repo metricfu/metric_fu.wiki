@@ -2,13 +2,13 @@
 
 ## Background Thoughts
 
-I'm thinking of organizing the various [TODO](https://github.com/metricfu/metric_fu/blob/master/TODO.md) items into a roadmap, to help sort out what needs to be done, from what could be done, and what should be done.
+Let's see if we can organizing the various [TODO](https://github.com/metricfu/metric_fu/blob/master/TODO.md) items into a roadmap, to help sort out what needs to be done, from what could be done, and what should be done.
 
-e.g. There was recently an issue created to add the turbulence gem.  Right now I'd prefer to continue to focus on cleaning up the metric_fu code, fixing it, and making it 'pluggable'.  
+There are somewhat regularly requests to add more metrics.  Right now it appears better to continue to focus on cleaning up the metric_fu code, fixing it, making it 'pluggable', and limiting file/class responsibilities/knowledge of each others' internals.  Actually, it would probably behoove use to remove more metrics.
 
-I think that what metrics to include and how is ultimately a bigger and important question than how to clean up the code.   Should we replace churn with turbulence? Should we replace cane with rubocop?  Should we add brakeman? What should be the 'core' metric tools and what should be options?  And how can we improve guidelines of how to understand the metrics we generate?
+What metrics to include is a big question about what purpose Metricfu serves, and what should be its 'core functionality.'  Should we replace churn with turbulence? Should we replace cane with rubocop?  Should we add brakeman?
 
-Thoughts? Interest in getting involved in putting together a roadmap?
+And we need to improve guidelines of how to understand the metrics we generate.
 
 ## Draft Roadmap
 
