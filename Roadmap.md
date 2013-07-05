@@ -18,7 +18,8 @@ These will almost necessarily require clarifying the internal program interfaces
 
 1. Each metric configures itself and adds itself to a list of configured plugins
 2. Rearrange classes, files, and narrow each classes public api
-3. Plugins can use an Environment object to check for ruby version, engine, capabilities, etc.
+3. Plugins can use an Environment object to check for ruby version, engine, capabilities, os, etc.
+4. Reduce class responsibilities.  Commenting the top of each class with its responsibilities should help
 
 ### Enhancements
 
