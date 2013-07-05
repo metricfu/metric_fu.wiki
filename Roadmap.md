@@ -6,7 +6,7 @@ Let's see if we can organize the various [TODO](https://github.com/metricfu/metr
 
 There are somewhat regularly requests to add more metrics.  Right now it appears better to continue to focus on cleaning up the metric_fu code, fixing it, making it 'pluggable', and limiting file/class responsibilities/knowledge of each others' internals.  Actually, it would probably behoove use to remove more metrics.
 
-What metrics to include is a big question about what purpose Metricfu serves, and what should be its 'core functionality.'  Should we replace churn with turbulence? Should we replace cane with rubocop?  Should we add brakeman?
+What metrics to include is a big question about what purpose Metricfu serves, and what should be its 'core functionality.'  Should we replace churn with turbulence? Should we replace cane with rubocop?  Should we add brakeman? Should metrics execute code such as with simplecov or mutant?
 
 And we need to improve guidelines of how to understand the metrics we generate.
 
