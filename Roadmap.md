@@ -78,7 +78,7 @@ end
 
 3) Prepare a report for each metric, including a graph if so configured. This uses historical runs of metric_fu
 
-4) Optionally open a browser window
+4) Optionally open a browser window, see [launchy](https://github.com/copiousfreetime/launchy)
 
 ## Important classes in MetricFu
 
