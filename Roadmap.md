@@ -24,7 +24,53 @@ Code parser / analyzer / s-expression processor to get metric location and line 
 
 ### (Desired) Execution flow:
 
-1) Configure which metrics to run and their settings
+0) At initialization, load ~/.metrics and/or local .metrics [see how pry does it](https://github.com/pry/pry/blob/master/lib/pry/pry_class.rb)
+
+1) Configure which metrics to run and their settings.  e.g.
+
+```ruby
+module MetricFu
+  def self.configure
+    metric_configs.each do |metric_config|
+      metric_config.configure # excludes mri, rcov, etc
+    end
+  end
+end
+MetricFu.configure
+```
+Each metric configures itself e.g.
+
+```ruby
+module MetricFu
+   class Configuration
+     attr_accessor :configs
+     def add_config(config)
+       self.configs = (Array(configs) << config).uniq
+     end
+     class Config
+       # Encapsulates the configuration options for each metric
+       # and configures MetricFu for that metric
+       # Usage:
+       #   metric :flog
+       #   metric_options {}
+       #   graph :flog
+       #   graph_engine :bluff
+       #   graph_engine_options :bluff
+       # Add config instance to the MetricFu::Configuration instance
+       def initialize
+         MetricFu::Configuration.run do |config|
+           config.add_config(self)
+         end
+       end
+       # Configures the metric, can be modified in subclasses which call super
+       def configure
+         do_stuff unless skip_metric
+       end
+       def skip_metric; false; end
+    end
+  end
+end
+```
 
 2) Run each metric (hotspots always runs last. It requires the input of the other metrics)
   * normalize/format its output, and cache it.  e.g. MetricFu::bar vs. MetricFu#bar etc.
