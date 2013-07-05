@@ -10,6 +10,49 @@ I think that what metrics to include and how is ultimately a bigger and importan
 
 Thoughts? Interest in getting involved in putting together a roadmap?
 
+## Draft Roadmap
+
+### Plugin System / Modularity
+
+These will almost necessarily require clarifying the internal program interfaces
+
+1. Each metric configures itself and adds itself to a list of configured plugins
+2. Rearrange classes, files, and narrow each classes public api
+3. Plugins can use an Environment object to check for ruby version, engine, capabilities, etc.
+
+### Enhancements
+
+1. Switch from `rake stats` to code_metrics
+2. Add Formatters to enable output customization
+2. Be able to run metric tools from metric_fu without shelling out
+3. Make it easier to whitelist metrics when running from the commandline (cli)
+4. Surface configurable options.  (Right now you basically need to look in configuration.rb for symbols)
+5. Add configurable logger to all output streams
+6. Be able to specify folders to run against rather than just app and lib
+7. Be able to generate historical metrics for eg gem releases (tagged with appropriate date)
+
+### Analysis
+
+1. Make the Location and LineNumber classes work
+2. Clarify hotspot weighting
+
+### Testing
+
+1. Test against a dummy rails app.
+2. Remove / Modify Devver code from the generators/hotspots_spec and base/hotspot_analzyer_spec
+3. Add tests
+4. Remove useless tests
+
+### Reporting
+
+1. Make the graphs prettier. See turbulence.
+2. Make the hotspots page prettier
+
+### Documentation
+
+1. Understand and explain how each metric can be used
+2. Use yard doc, remove outdated comments
+
 ## The pieces of metric fu
 
 For each metric
