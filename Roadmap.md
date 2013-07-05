@@ -1,4 +1,3 @@
-
 ## Background Thoughts
 
 Let's see if we can organize the various [TODO](https://github.com/metricfu/metric_fu/blob/master/TODO.md) items into a roadmap, to help sort out what needs to be done, from what could be done, and what should be done.
@@ -120,6 +119,8 @@ module MetricFu
   end
 end
 ```
+
+To consider: Pry distinguishes between activated plugins and enabled plugins.  When a plugin is activated, it's libraries are required.  Whether it is used is determined by whether it is enabled.
 
 2) Run each metric (hotspots always runs last. It requires the input of the other metrics)
   * normalize/format its output, and cache it.  e.g. MetricFu::bar vs. MetricFu#bar etc.
