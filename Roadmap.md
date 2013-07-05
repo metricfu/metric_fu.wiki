@@ -2,7 +2,7 @@
 
 ## Background Thoughts
 
-Let's see if we can organizing the various [TODO](https://github.com/metricfu/metric_fu/blob/master/TODO.md) items into a roadmap, to help sort out what needs to be done, from what could be done, and what should be done.
+Let's see if we can organize the various [TODO](https://github.com/metricfu/metric_fu/blob/master/TODO.md) items into a roadmap, to help sort out what needs to be done, from what could be done, and what should be done.
 
 There are somewhat regularly requests to add more metrics.  Right now it appears better to continue to focus on cleaning up the metric_fu code, fixing it, making it 'pluggable', and limiting file/class responsibilities/knowledge of each others' internals.  Actually, it would probably behoove use to remove more metrics.
 
