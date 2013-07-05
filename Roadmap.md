@@ -20,6 +20,12 @@ These will almost necessarily require clarifying the internal program interfaces
 2. Rearrange classes, files, and narrow each classes public api
 3. Plugins can use an Environment object to check for ruby version, engine, capabilities, os, etc.
 4. Reduce class responsibilities.  Commenting the top of each class with its responsibilities should help
+  1. Make a proper metric grapher subclass
+  2. Make a proper individual metric configuration subclass
+  3. Make a proper formatter object
+  4. Make a proper metric runner object
+  5. Get rid of how MetricFu and MetricFu::Configuration reach into each other back and forth.
+  6. Tease apart how Hotspots are calculated and compared.
 
 ### Enhancements
 
