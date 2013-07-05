@@ -55,3 +55,44 @@ Code parser / analyzer / s-expression processor to get metric location and line 
 * MetricFu::Hotspot
   * :generate_records
 * MetricFu::HotspotAnalyzer
+
+## Prospective new folder structure
+
+Also see the [config PR](https://github.com/metricfu/metric_fu/pull/91/files#diff-1) and [grapher PR](https://github.com/metricfu/metric_fu/pull/89/files)
+
+     lib/
+        metric_fu.rb
+        metric_fu_requires.rb
+        metric_fu/
+                       configuration.rb # contains MetricConfig
+                         # which contains all the configuration info for each metric
+                         # is in a collection of configured metrics in the Configuration
+                         # has :configure method that sets the metric_name, metric_conf, if gaphed, when skipped/activated
+                         # MetricFu::ChurnConfig
+                       metric.rb # was generator, is interface for running, analyzing, formatting, outputting metrics
+                       metrics/
+                         MetricFu::Churn < MetricFu::Metric
+                           churn/ 
+                              config.rb # MetricFu::ChurnConfig
+                           hotspots/
+                             config.rb
+                             analyzer/ # 
+                       runner.rb # === generator :emit base used by each metric
+                       formatter.rb # === generator :analyze / :to_h base used by each metric
+                       environment.rb # contains info about ruby environs e.g. rails? mri? supports_ripper? 192?
+                       file_system_operations.rb # ensure directories exists, knows code_dirs
+                       report.rb # uses current results and historical
+                         report/template.rb 
+                         report/html_template.rb
+                       graph
+                         graph/grapher.rb
+                       logger.rb
+                       cli.rb
+                         cli/etc.
+                       parser.rb # has helpers that can get class and method name for a line number
+                       run.rb / controller.rb # coordinates configuring, running, formatting, and outputting metrics
+      tasks/
+        metric_fu.rake
+    .metrics
+
+Part of doing this is to not make the Configuration object create methods and instance variables everywhere.  Each metric can configure itself and add itself to metric_fu (allows for plugins).
