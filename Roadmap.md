@@ -20,7 +20,7 @@ These will almost necessarily require clarifying the internal program interfaces
 4. Reduce class responsibilities.  Commenting the top of each class with its responsibilities should help
   1. Make a proper metric grapher subclass
   2. Make a proper individual metric configuration subclass
-  3. Make a proper formatter object
+  3. ~~Make a proper formatter object~~
   4. Make a proper metric runner object
   5. Get rid of how MetricFu and MetricFu::Configuration reach into each other back and forth.
   6. Tease apart how Hotspots are calculated and compared.
@@ -28,13 +28,13 @@ These will almost necessarily require clarifying the internal program interfaces
 ### Enhancements
 
 1. Switch from `rake stats` to code_metrics
-2. Add Formatters to enable output customization
-2. Be able to run metric tools from metric_fu without shelling out
-3. Make it easier to whitelist metrics when running from the commandline (cli)
-4. Surface configurable options.  (Right now you basically need to look in configuration.rb for symbols)
-5. Add configurable logger to all output streams
-6. Be able to specify folders to run against rather than just app and lib
-7. Be able to generate historical metrics for eg gem releases (tagged with appropriate date)
+2. ~~Add Formatters to enable output customization~~
+3. Be able to run metric tools from metric_fu without shelling out
+4. Make it easier to whitelist metrics when running from the commandline (cli)
+5. Surface configurable options.  (Right now you basically need to look in configuration.rb for symbols)
+6. Add configurable logger to all output streams
+7. Be able to specify folders to run against rather than just app and lib
+8. Be able to generate historical metrics for eg gem releases (tagged with appropriate date)
 
 ### Analysis
 
@@ -140,10 +140,12 @@ To consider: Pry distinguishes between activated plugins and enabled plugins.  W
   * :add_metric(metric_name_as_symbol)
   * :add_graph(metric_name_as_symbol)
   * :configure_metric(metric_name_as_symbol, options_hash)
-* MetricFu::Report
-  * :generate_report
+* MetricFu::Result
+  * :add
+* MetricFu::Reporter
+  * :notify sends messages to configured formatters
 * MetricFu::Template
-  * :report
+  * :result
 * MetricFu::Grapher
 * MetricFu::Graph
   * :add(graph_type, graph engine)
