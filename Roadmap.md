@@ -176,14 +176,17 @@ Also see the [config PR](https://github.com/metricfu/metric_fu/pull/91/files#dif
                              config.rb
                              analyzer/ # 
                        runner.rb # === generator :emit base used by each metric
-                       formatter.rb # === generator :analyze / :to_h base used by each metric
+                       formatter.rb
+                       formatter/
+                         html.rb
+                         html/
+                           templates/
+                           graphs/
+                             graph/grapher.rb
+                         yaml.rb
+                       reporter.rb # notifies configured formatters about various events
                        environment.rb # contains info about ruby environs e.g. rails? mri? supports_ripper? 192?
                        file_system_operations.rb # ensure directories exists, knows code_dirs
-                       report.rb # uses current results and historical
-                         report/template.rb 
-                         report/html_template.rb
-                       graph
-                         graph/grapher.rb
                        logger.rb
                        cli.rb
                          cli/etc.
