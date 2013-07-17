@@ -91,7 +91,7 @@ Code parser / analyzer / s-expression processor to get metric location and line 
 
 0) At initialization, load ~/.metrics and/or local .metrics [see how pry does it](https://github.com/pry/pry/blob/master/lib/pry/pry_class.rb)
 
-1) Configure which metrics to run and their settings.  e.g.
+1) Configure which metrics to run and their settings.  See [#91](https://github.com/metricfu/metric_fu/pull/91) e.g.
 
 ```ruby
 module MetricFu
@@ -140,7 +140,10 @@ end
 To consider: Pry distinguishes between activated plugins and enabled plugins.  When a plugin is activated, it's libraries are required.  Whether it is used is determined by whether it is enabled.
 
 2) Run each metric (hotspots always runs last. It requires the input of the other metrics)
-  * normalize/format its output, and cache it.  e.g. MetricFu::bar vs. MetricFu#bar etc.
+  * normalize/format its output, and cache it.  e.g. 
+    * class methods: MetricFu::bar, MetricFu.bar
+    * instance methods MetricFu#bar, metric_fu.bar
+    * class constants: MetricFu::Bar
   * Analyze the output and cache the results
 
 3) Prepare a report for each metric, including a graph if so configured. This uses historical runs of metric_fu
