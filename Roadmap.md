@@ -26,6 +26,7 @@ These will almost necessarily require clarifying the internal program interfaces
   6. Tease apart how Hotspots are calculated and compared.
      * metric, problem, score, weight, line, file, trend? suggestion?, problem_type (file, class, method)
 5. Logic to enable or skip metrics
+6. Consider making a linter to validate metric plugins, like [ActiveModel::Lint::Tests](http://yehudakatz.com/2010/01/10/activemodel-make-any-ruby-object-feel-like-activerecord/) so that external metric_fu plugins can easily test themselves.
 
 ### Enhancements
 
