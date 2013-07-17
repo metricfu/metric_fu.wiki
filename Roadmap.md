@@ -14,7 +14,7 @@ And we need to improve guidelines of how to understand the metrics we generate.
 
 These will almost necessarily require clarifying the internal program interfaces
 
-1. Each metric configures itself and adds itself to a list of configured plugins
+1. Each metric configures itself and adds itself to a list of configured plugins [#91](https://github.com/metricfu/metric_fu/pull/91)
 2. Rearrange classes, files, and narrow each classes public api
 3. Plugins can use an Environment object to check for ruby version, engine, capabilities, os, etc.
 4. Reduce class responsibilities.  Commenting the top of each class with its responsibilities should help
@@ -24,6 +24,7 @@ These will almost necessarily require clarifying the internal program interfaces
   4. Make a proper metric runner object
   5. Get rid of how MetricFu and MetricFu::Configuration reach into each other back and forth.
   6. Tease apart how Hotspots are calculated and compared.
+5. Logic to enable or skip metrics
 
 ### Enhancements
 
@@ -32,9 +33,22 @@ These will almost necessarily require clarifying the internal program interfaces
 3. Be able to run metric tools from metric_fu without shelling out
 4. Make it easier to whitelist metrics when running from the commandline (cli)
 5. Surface configurable options.  (Right now you basically need to look in configuration.rb for symbols)
-6. Add configurable logger to all output streams
+  * environment: rail? mri? jruby? ripper? cruise_control? osx?
+  * logging: log_level, output destination
+  * io: directories( code_dirs, base_dir, scratch_dir, output_dir, data_dir, roo_dir, template_dir)
+  * reporting: templates classes, selectedd template, link_prefix, syntax_highlighting, open report in browser?, graph engine
+  * formatters: available and enabled
+  * metrics: enabled metrics and config
+  * any library extensions
+  * error behavior
+6. Add configurable Logger to all output streams, with a `log_level` e.g. debug, info, warn, fatal
 7. Be able to specify folders to run against rather than just app and lib
-8. Be able to generate historical metrics for eg gem releases (tagged with appropriate date)
+8. Be able to generate historical metrics for eg gem releases (tagged with appropriate date). file format should be sequential by data, e.g. yyyymmdd-sequencenumber-fingerprint.yml where fingerprint method can be configured. Possibly use git for-each tag
+9. Have an ErrorHandler with hooks, failure messages, and can output debug-info to paste into issues
+   * Also have ExitCodes.
+10. Environment class that knows the ruby version, engine, ripper support, any errors, log level, operating system, artifact / output directory
+11. Be able to set run date on the metric reports so that we can generate historical metrics. see #8
+12. Identify trends, make suggestions?
 
 ### Analysis
 
@@ -45,17 +59,20 @@ These will almost necessarily require clarifying the internal program interfaces
 
 1. Test against a dummy rails app.
 2. Remove / Modify Devver code from the generators/hotspots_spec and base/hotspot_analzyer_spec
-3. Add tests
+3. Add (pending) tests
 4. Remove useless tests
 
 ### Reporting
 
 1. Make the graphs prettier. See turbulence.
 2. Make the hotspots page prettier
+3. For HTML pages
+  * use pjax to make it faster
+  * add more links between reports to make exploration easier
 
 ### Documentation
 
-1. Understand and explain how each metric can be used
+1. Understand and explain how each metric can be used, purpose of metric. e.g. complexity, duplication, smells
 2. Use yard doc, remove outdated comments
 
 ## The pieces of metric fu
