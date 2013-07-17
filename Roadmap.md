@@ -73,7 +73,7 @@ These will almost necessarily require clarifying the internal program interfaces
 
 ### Documentation
 
-1. Understand and explain how each metric can be used, purpose of metric. e.g. complexity, duplication, smells
+1. Understand and explain how each metric can be used, purpose of metric. e.g. complexity, duplication, smells, coverage, security, style, documentation
 2. Use yard doc, remove outdated comments
 
 ## The pieces of metric fu
