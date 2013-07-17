@@ -24,6 +24,7 @@ These will almost necessarily require clarifying the internal program interfaces
   4. Make a proper metric runner object
   5. Get rid of how MetricFu and MetricFu::Configuration reach into each other back and forth.
   6. Tease apart how Hotspots are calculated and compared.
+     * metric, problem, score, weight, line, file, trend? suggestion?, problem_type (file, class, method)
 5. Logic to enable or skip metrics
 
 ### Enhancements
