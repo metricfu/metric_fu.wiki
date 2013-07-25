@@ -2,7 +2,7 @@
 
 | Metric Type        | About           | Name  | Plugin |
 | ------------- |-------------| -----| -----|
-| -- | -- | [metric_fu-Saikuro](https://github.com/metricfu/Saikuro) | metric_fu |
+| -- | -- | [metric_fu-Saikuro](https://github.com/metricfu/Saikuro), [saikuro-treemap](https://github.com/metricfu/saikuro_treemap) | metric_fu |
 | -- | -- | [rails_best_practices](https://github.com/railsbp/rails_best_practices) | metric_fu |
 | -- | -- | [rcov](http://rubygems.org/gems/rcov) | metric_fu |
 | -- | -- | [metric_fu-roodi](https://github.com/metricfu/roodi) | metric_fu |
@@ -33,4 +33,9 @@
 | -- | -- | [autometric](https://rubyforge.org/projects/autometric) [video](http://blip.tv/ben-burkert/autometric-demo-478616) | -- |
 | -- | -- | [perftools.rb](https://github.com/tmm1/perftools.rb) | -- |
 
-[jenkins ruby metrics](https://github.com/jenkinsci/rubymetrics-plugin)
+* [jenkins ruby metrics](https://github.com/jenkinsci/rubymetrics-plugin) also [1](https://github.com/fabn/rails-jenkins-template), [2](http://artsy.github.io/blog/2012/10/09/how-to-run-rspec-test-suites-in-parallel-with-jenkins-ci-build-flow/), [3](http://www.multunus.com/2011/07/continuous-delivery-code-metrics-with-metrical), [4](https://wiki.jenkins-ci.org/display/JENKINS/Configuring+a+Rails+build), [5](https://github.com/masterthought/jenkins-cucumber-jvm-reports-plugin-java), [6](http://reefpoints.dockyard.com/ruby/2012/03/05/our-ci-setup.html), [7](http://danmcclain.net/blog/2011/11/22/using-jenkins-with-rails/), [8](http://www.natontesting.com/2011/01/12/rspec-and-ci_reporter/), [9](http://www.natontesting.com/2012/05/25/rspec-junit-formatter-for-jenkins/)
+* [code_rippa doc printer](https://github.com/benjamintanweihao/code_rippa)
+* [language agnostic code metrics, python](https://github.com/matsu911/code_metrics), [ruby](https://github.com/alexeypetrushin/code_stats)
+* [test smells](http://jakescruggs.blogspot.com/2009/04/smells-of-testing-signs-your-tests-are.html)
+* misc rails code stats [0](https://github.com/rails/rails/pull/11148), [1](https://github.com/nathanhumbert/rails_code_stats/tree/master/lib), [2](https://github.com/danmayer/code_statistics), [3](https://github.com/joshbuddy/code_stats/blob/master/lib/code_stats.rb)
+* git stats [1](https://rubygems.org/gems/gitstats), [2](https://rubygems.org/gems/gitstats-ruby), [3](https://github.com/tomgi/git_stats)
