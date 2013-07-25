@@ -1,3 +1,7 @@
+## Versioning
+
+* [pessimize](https://github.com/joonty/pessimize), [blog](http://joncairns.com/2013/07/using-the-pessimistic-version-constraint-operator-with-ruby-gem-versions/)
+
 ## Ruby
 
 | Metric Type        | About           | Name  | Plugin |
@@ -39,3 +43,5 @@
 * [test smells](http://jakescruggs.blogspot.com/2009/04/smells-of-testing-signs-your-tests-are.html)
 * misc rails code stats [0](https://github.com/rails/rails/pull/11148), [1](https://github.com/nathanhumbert/rails_code_stats/tree/master/lib), [2](https://github.com/danmayer/code_statistics), [3](https://github.com/joshbuddy/code_stats/blob/master/lib/code_stats.rb)
 * git stats [1](https://rubygems.org/gems/gitstats), [2](https://rubygems.org/gems/gitstats-ruby), [3](https://github.com/tomgi/git_stats)
+
+## How to use metrics / tools
