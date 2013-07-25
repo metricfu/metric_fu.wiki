@@ -11,10 +11,11 @@
 | -- | -- | [flog](https://github.com/seattlerb/flog) | metric_fu |
 | -- | -- | [reek](https://github.com/troessner/reek) | metric_fu |
 | -- | -- | [cane](http://github.com/square/cane) | metric_fu |
-| -- | -- | [code_metrics](https://github.com/bf4/code_metrics) | in consideration |
+| -- | -- | [code_metrics](https://github.com/bf4/code_metrics) | in consideration to replace rake stats |
 | -- | -- | [mutant](https://github.com/mbj/mutant) | in consideration |
 | -- | -- | [turbulence](https://github.com/chad/turbulence) | in consideration |
 | -- | -- | [brakeman](https://github.com/metricfu/brakeman) | -- |
+| -- | -- | [holepicker](https://github.com/jsuder/holepicker) | -- |
 | -- | - -| [Outlaw](https://github.com/bglusman/Outlaw) | -- |
 | -- | -- | [Git statistics](https://github.com/kevinjalbert/git_statistics) | -- |
 | -- | -- | [Excellent](https://github.com/simplabs/excellent) | -- |
@@ -29,7 +30,7 @@
 | -- | -- | [hopper](https://github.com/holman/hopper) | -- |
 | -- | -- | [metriks](https://github.com/eric/metriks) | -- |
 | -- | -- | [rubocop](https://github.com/bbatsov/rubocop) | -- |
+| -- | -- | [autometric](https://rubyforge.org/projects/autometric) [video](http://blip.tv/ben-burkert/autometric-demo-478616) | -- |
 | -- | -- | [perftools.rb](https://github.com/tmm1/perftools.rb) | -- |
 
 [jenkins ruby metrics](https://github.com/jenkinsci/rubymetrics-plugin)
-
