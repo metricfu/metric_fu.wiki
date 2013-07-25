@@ -1,6 +1,7 @@
 ## Ruby
 
-|_. metric type |_. about |_. name/repo |
+| Metric Type        | About           | Name  |
+| ------------- |-------------| -----|
 | -- | -- | [metric_fu-Saikuro](https://github.com/metricfu/Saikuro) |
 | -- | -- | [rails_best_practices](https://github.com/railsbp/rails_best_practices) |
 | -- | -- | [rcov](http://rubygems.org/gems/rcov) |
