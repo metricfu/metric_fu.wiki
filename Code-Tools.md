@@ -34,6 +34,7 @@
 | -- | -- | [hopper](https://github.com/holman/hopper) | -- |
 | -- | -- | [metriks](https://github.com/eric/metriks) | -- |
 | -- | -- | [rubocop](https://github.com/bbatsov/rubocop) | -- |
+| static analysis, linter | -- | [ruby-lint](https://github.com/YorickPeterse/ruby-lint/) | -- |
 | -- | -- | [autometric](https://rubyforge.org/projects/autometric) [video](http://blip.tv/ben-burkert/autometric-demo-478616) | -- |
 | -- | -- | [perftools.rb](https://github.com/tmm1/perftools.rb) | -- |
 
