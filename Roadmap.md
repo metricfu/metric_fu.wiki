@@ -10,6 +10,8 @@ And we need to improve guidelines of how to understand the metrics we generate.
 
 ## Draft Roadmap
 
+- See https://github.com/metricfu/metric_fu/issues/113
+
 ### Plugin System / Modularity
 
 These will almost necessarily require clarifying the internal program interfaces
