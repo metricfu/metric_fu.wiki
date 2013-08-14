@@ -2,4 +2,6 @@
 
 [All Pages](wiki/_pages)
 
-# [Roadmap](wiki/Roadmap)
+## [Roadmap](wiki/Roadmap)
+
+## [Usage](wiki/Usage)
