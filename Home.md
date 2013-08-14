@@ -4,4 +4,4 @@
 
 ## [Roadmap](wiki/Roadmap)
 
-## [Usage](wiki/Usage)
+## Usage
