@@ -5,3 +5,7 @@
 ## [Roadmap](wiki/Roadmap)
 
 ## Usage
+
+## Features
+
+* Cane code quality threshold checking is not included in the hotspots report
