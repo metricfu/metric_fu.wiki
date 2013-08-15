@@ -1,41 +1,44 @@
 ## Versioning
 
+* [Semantic Versioning](http://semver.org/)
 * [pessimize](https://github.com/joonty/pessimize), [blog](http://joncairns.com/2013/07/using-the-pessimistic-version-constraint-operator-with-ruby-gem-versions/)
 
 ## Ruby
 
 | Metric Type        | About           | Name  | Plugin |
 | ------------- |-------------| -----| -----|
-| -- | -- | [metric_fu-Saikuro](https://github.com/metricfu/Saikuro), [saikuro-treemap](https://github.com/metricfu/saikuro_treemap) | metric_fu |
-| -- | -- | [rails_best_practices](https://github.com/railsbp/rails_best_practices) | metric_fu |
-| -- | -- | [rcov](http://rubygems.org/gems/rcov) | metric_fu |
-| -- | -- | [metric_fu-roodi](https://github.com/metricfu/roodi) | metric_fu |
-| -- | -- | [flay](https://github.com/seattlerb/flay) | metric_fu |
-| -- | -- | [Churn](http://github.com/danmayer/churn) |  metric_fu |
-| -- | -- | [flog](https://github.com/seattlerb/flog) | metric_fu |
-| -- | -- | [reek](https://github.com/troessner/reek) | metric_fu |
-| -- | -- | [cane](http://github.com/square/cane) | metric_fu |
-| -- | -- | [code_metrics](https://github.com/bf4/code_metrics) | in consideration to replace rake stats |
-| -- | -- | [mutant](https://github.com/mbj/mutant) | in consideration |
-| -- | -- | [turbulence](https://github.com/chad/turbulence) | in consideration |
-| -- | -- | [brakeman](https://github.com/metricfu/brakeman) | -- |
-| -- | -- | [holepicker](https://github.com/jsuder/holepicker) | -- |
+| cyclic complexity | -- | [metric_fu-Saikuro](https://github.com/metricfu/Saikuro), [saikuro-treemap](https://github.com/metricfu/saikuro_treemap) | metric_fu |
+| code style | -- | [rails_best_practices](https://github.com/railsbp/rails_best_practices) | metric_fu |
+| test coverage | -- | [rcov](http://rubygems.org/gems/rcov), [SimpleCov](https://github.com/colszowka/simplecov), [SimpleCov-rcov-text](https://github.com/kina/simplecov-rcov-text) | metric_fu |
+| opinionated Object Oriented Design Inferometer | -- | [metric_fu-roodi](https://github.com/metricfu/roodi), [roodi](https://github.com/roodi/roodi) | metric_fu |
+| duplicate / similar code | -- | [flay](https://github.com/seattlerb/flay) | metric_fu |
+| code churn | -- | [Churn](http://github.com/danmayer/churn) |  metric_fu |
+| complexity | -- | [flog](https://github.com/seattlerb/flog) | metric_fu |
+| code smells | -- | [reek](https://github.com/troessner/reek) | metric_fu |
+| abc complexity, style | -- | [cane](http://github.com/square/cane) | metric_fu |
+| lines of code/test | -- | [code_metrics](https://github.com/bf4/code_metrics) | metric_fu |
+| mutation testing | -- | [mutant](https://github.com/mbj/mutant) | in consideration |
+| complexity vs. churn | -- | [turbulence](https://github.com/chad/turbulence) | in consideration |
+| static analysis, security scanner | -- | [brakeman](https://github.com/metricfu/brakeman) | -- |
+| checks gemfile for known vulnerabilities | -- | [holepicker](https://github.com/jsuder/holepicker) | -- |
 | -- | - -| [Outlaw](https://github.com/bglusman/Outlaw) | -- |
 | -- | -- | [Git statistics](https://github.com/kevinjalbert/git_statistics) | -- |
-| -- | -- | [Excellent](https://github.com/simplabs/excellent) | -- |
-| -- | -- | [laser](https://github.com/metricfu/laser) | -- |
+| static analysis | -- | [Excellent](https://github.com/simplabs/excellent) | -- |
+| static analysis | -- | [laser](https://github.com/metricfu/laser) | -- |
 | -- | -- | [discover unused partials](https://github.com/vinibaggio/discover-unused-partials) | -- |
 | -- | -- | [heckle](https://github.com/metricfu/heckle) | -- |
 | -- | -- | [gauntlet](https://github.com/metricfu/gauntlet) | -- |
 | -- | -- | [repodepot](https://github.com/metricfu/repodepot-ruby) | -- |
 | -- | -- | [rails indexes](https://github.com/eladmeidar/rails_indexes) | -- |
-| -- | -- | [consistency fail](https://github.com/trptcolin/consistency_fail) | -- |
+| checks rails app for missing db indices  | -- | [consistency fail](https://github.com/trptcolin/consistency_fail) | -- |
 | -- | -- | [appraisal](https://github.com/thoughtbot/appraisal) | -- |
 | -- | -- | [hopper](https://github.com/holman/hopper) | -- |
 | -- | -- | [metriks](https://github.com/eric/metriks) | -- |
-| -- | -- | [rubocop](https://github.com/bbatsov/rubocop) | -- |
+| static analysis, code style | -- | [rubocop](https://github.com/bbatsov/rubocop) | -- |
 | static analysis, linter | -- | [ruby-lint](https://github.com/YorickPeterse/ruby-lint/) | -- |
+| static analysis | -- | [pelusa](https://github.com/codegram/pelusa), rbx only | -- |
 | -- | -- | [autometric](https://rubyforge.org/projects/autometric) [video](http://blip.tv/ben-burkert/autometric-demo-478616) | -- |
+| dead code detector | -- | [old_yeller](https://github.com/schleyfox/old_yeller) | -- |
 | -- | -- | [perftools.rb](https://github.com/tmm1/perftools.rb) | -- |
 
 * [jenkins ruby metrics](https://github.com/jenkinsci/rubymetrics-plugin) also [1](https://github.com/fabn/rails-jenkins-template), [2](http://artsy.github.io/blog/2012/10/09/how-to-run-rspec-test-suites-in-parallel-with-jenkins-ci-build-flow/), [3](http://www.multunus.com/2011/07/continuous-delivery-code-metrics-with-metrical), [4](https://wiki.jenkins-ci.org/display/JENKINS/Configuring+a+Rails+build), [5](https://github.com/masterthought/jenkins-cucumber-jvm-reports-plugin-java), [6](http://reefpoints.dockyard.com/ruby/2012/03/05/our-ci-setup.html), [7](http://danmcclain.net/blog/2011/11/22/using-jenkins-with-rails/), [8](http://www.natontesting.com/2011/01/12/rspec-and-ci_reporter/), [9](http://www.natontesting.com/2012/05/25/rspec-junit-formatter-for-jenkins/)
@@ -44,5 +47,11 @@
 * [test smells](http://jakescruggs.blogspot.com/2009/04/smells-of-testing-signs-your-tests-are.html)
 * misc rails code stats [0](https://github.com/rails/rails/pull/11148), [1](https://github.com/nathanhumbert/rails_code_stats/tree/master/lib), [2](https://github.com/danmayer/code_statistics), [3](https://github.com/joshbuddy/code_stats/blob/master/lib/code_stats.rb)
 * git stats [1](https://rubygems.org/gems/gitstats), [2](https://rubygems.org/gems/gitstats-ruby), [3](https://github.com/tomgi/git_stats)
+
+## Debugging
+
+* [valgrind and gdb](http://blog.flavorjon.es/2009/06/easily-valgrind-gdb-your-ruby-c.html)
+* [PLine](https://github.com/soba1104/PLine)
+* [RbLineProf](https://github.com/tmm1/rblineprof)
 
 ## How to use metrics / tools
