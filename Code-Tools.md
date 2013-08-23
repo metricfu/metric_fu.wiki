@@ -43,8 +43,8 @@
 | static analysis, code style | -- | [tailor](https://github.com/turboladen/tailor) | -- |
 | code metrics, non-ruby | -- | [PMD](https://github.com/pmd/pmd) | -- |
 | mutation testing | Haskell's QuickCheck in ruby | [rushcheck](https://github.com/IKEGAMIDaisuke/rushcheck) | -- |
-| cyclomatic complexity | requires rcov, rspec | [crap4r](https://github.com/kevinrutherford/crap4r/blob/master/bin/crap4r) | dead |
-| duplicate lines report | -- | [dont_repeat_yourself](https://github.com/21croissants/dont_repeat_yourself) | form simian analyzer |
+| cyclomatic complexity | requires rcov, rspec | [crap4r](https://github.com/kevinrutherford/crap4r/blob/master/bin/crap4r) | -- |
+| duplicate lines report | from simian | [dont_repeat_yourself](https://github.com/21croissants/dont_repeat_yourself) | -- |
 | -- | -- | [perftools.rb](https://github.com/tmm1/perftools.rb) | -- |
 | meta ci metric gem tools | -- | [devtools](https://github.com/rom-rb/devtools) | -- |
 
