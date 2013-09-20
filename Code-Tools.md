@@ -47,7 +47,7 @@
 | duplicate lines report | from simian | [dont_repeat_yourself](https://github.com/21croissants/dont_repeat_yourself) | -- |
 | -- | -- | [perftools.rb](https://github.com/tmm1/perftools.rb) | -- |
 | meta ci metric gem tools | -- | [devtools](https://github.com/rom-rb/devtools) | -- |
-
+| sandi meter | [sandi metz rules](http://robots.thoughtbot.com/post/50655960596/sandi-metz-rules-for-developers) | [sandi_meter](https://github.com/makaroni4/sandi_meter) | -- |
 * [jenkins ruby metrics](https://github.com/jenkinsci/rubymetrics-plugin) also [1](https://github.com/fabn/rails-jenkins-template), [2](http://artsy.github.io/blog/2012/10/09/how-to-run-rspec-test-suites-in-parallel-with-jenkins-ci-build-flow/), [3](http://www.multunus.com/2011/07/continuous-delivery-code-metrics-with-metrical), [4](https://wiki.jenkins-ci.org/display/JENKINS/Configuring+a+Rails+build), [5](https://github.com/masterthought/jenkins-cucumber-jvm-reports-plugin-java), [6](http://reefpoints.dockyard.com/ruby/2012/03/05/our-ci-setup.html), [7](http://danmcclain.net/blog/2011/11/22/using-jenkins-with-rails/), [8](http://www.natontesting.com/2011/01/12/rspec-and-ci_reporter/), [9](http://www.natontesting.com/2012/05/25/rspec-junit-formatter-for-jenkins/)
 * [code_rippa doc printer](https://github.com/benjamintanweihao/code_rippa)
 * [language agnostic code metrics, python](https://github.com/matsu911/code_metrics), [ruby](https://github.com/alexeypetrushin/code_stats)
