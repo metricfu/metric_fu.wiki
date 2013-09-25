@@ -35,7 +35,7 @@
 | -- | -- | [appraisal](https://github.com/thoughtbot/appraisal) | -- |
 | -- | -- | [hopper](https://github.com/holman/hopper) | -- |
 | -- | -- | [metriks](https://github.com/eric/metriks) | -- |
-| static analysis, code style | -- | [rubocop](https://github.com/bbatsov/rubocop) | -- |
+| static analysis, linter, code style | -- | [RuboCop](https://github.com/bbatsov/rubocop) | -- |
 | static analysis, linter | -- | [ruby-lint](https://github.com/YorickPeterse/ruby-lint/) | -- |
 | static analysis | -- | [pelusa](https://github.com/codegram/pelusa), rbx only | -- |
 | -- | -- | [autometric](https://rubyforge.org/projects/autometric) [video](http://blip.tv/ben-burkert/autometric-demo-478616) | -- |
