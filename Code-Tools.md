@@ -22,6 +22,7 @@
 | static analysis, security scanner | -- | [brakeman](https://github.com/metricfu/brakeman) | -- |
 | checks gemfile for known vulnerabilities | -- | [holepicker](https://github.com/jsuder/holepicker) | -- |
 | predictive bug finder | mines git history | [bugspots](https://github.com/igrigorik/bugspots) | in consideration |
+| static analysis | magic number detector | [mago](https://github.com/greyblake/mago) | -- |
 | -- | - -| [Outlaw](https://github.com/bglusman/Outlaw) | -- |
 | -- | -- | [Git statistics](https://github.com/kevinjalbert/git_statistics) | -- |
 | static analysis | -- | [Excellent](https://github.com/simplabs/excellent) | -- |
