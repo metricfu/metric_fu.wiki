@@ -1,5 +1,3 @@
-[(stale) homepage with configuration information](http://metric_fu.github.com/metric_fu)
-
 [All Pages](wiki/_pages)
 
 ## Overview
