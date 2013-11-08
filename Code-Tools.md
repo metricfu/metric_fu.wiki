@@ -17,6 +17,7 @@
 | code smells | -- | [reek](https://github.com/troessner/reek) | metric_fu |
 | abc complexity, style | -- | [cane](http://github.com/square/cane) | metric_fu |
 | lines of code/test | -- | [code_metrics](https://github.com/bf4/code_metrics) | metric_fu |
+| git pre-commit hook | checks commit style and content | [overcommit](https://github.com/causes/overcommit) | -- |
 | mutation testing | -- | [mutant](https://github.com/mbj/mutant) | in consideration |
 | complexity vs. churn | -- | [turbulence](https://github.com/chad/turbulence) | in consideration |
 | static analysis, security scanner | -- | [brakeman](https://github.com/metricfu/brakeman) | -- |
