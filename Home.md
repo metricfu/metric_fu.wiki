@@ -6,6 +6,8 @@ MetricFu is an aggregator of several static code analysis tools for Ruby. It dis
 
 ## [Roadmap](wiki/Roadmap)
 
+## [Table of code tools](wiki/Code-Tools)
+
 ## Configuration
 
 See [main github page](https://github.com/metricfu/metric_fu) for installation and usage instructions.
