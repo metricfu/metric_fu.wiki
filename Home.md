@@ -8,7 +8,7 @@ MetricFu is an aggregator of several static code analysis tools for Ruby. It dis
 
 ## [Table of code tools](wiki/Code-Tools)
 
-## Configuration
+## Usage
 
 See [main github page](https://github.com/metricfu/metric_fu) for installation and usage instructions.
 
@@ -26,6 +26,18 @@ MetricFu works out of the box; however you may want to change thresholds for war
 ```
 
 The correspondence between MetricFu and Cane parameters can be seen in [cane.rb](https://github.com/metricfu/metric_fu/blob/master/lib/metric_fu/metrics/cane/cane.rb) file - `def style_measure_param` maps MetricFu's `line_length` to Cane's `"--style-measure"`. 
+
+### Setup filehandler to easily open project files in favourite editor
+
+To open any of the files mentioned in metric_fu reports you could set a file handler ( file://, sublime://, ruby mine://
+
+In your metric_fu.rb initializer (config/initializers/metric_fu.rb):
+
+```ruby
+MetricFu::Configuration.run do |config|
+  MetricFu::Formatter::Templates.options['link_prefix'] = 'file:///'
+end
+```
 
 ### Integration with Jenkins
 
