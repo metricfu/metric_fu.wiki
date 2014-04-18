@@ -47,6 +47,6 @@ If you use Jenkins CI and wish to see MetricFu reports, the easiest way is to us
 
 * Cane code quality threshold checking is not included in the hotspots report
 
-## Projects or code that use MetricFu
+## Where is metric_fu used? (and how?)
 
 * https://github.com/GoDaddy-Hosting/ruby-sonar-plugin
