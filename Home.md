@@ -31,13 +31,17 @@ The correspondence between MetricFu and Cane parameters can be seen in [cane.rb]
 
 To open any of the files mentioned in metric_fu reports you could set a file handler ( file://, sublime://, ruby mine://
 
-In your metric_fu.rb initializer (config/initializers/metric_fu.rb):
+Inside your `.metrics` configuration:
 
 ```ruby
 MetricFu::Configuration.run do |config|
-  MetricFu::Formatter::Templates.options['link_prefix'] = 'file:///'
+  config.templates_configuration do |tc|
+    tc.link_prefix = 'sublime:/'
+  end
 end
 ```
+
+Note: You may also need to configure your browser to handle the custom protocol.
 
 ### Integration with Jenkins
 
