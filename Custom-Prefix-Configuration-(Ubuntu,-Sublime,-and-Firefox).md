@@ -59,7 +59,7 @@ subl $request       # Launch ST2
 We just need to remove `sublime://`, which is the first 10 characters. Replace `subl` if you have it configured to use `sublime`.
 
 ### Done
-Now run `metric_fu` in your terminal, go to a section and click a file link. Firefox will ask you what you want to launch the application with, `browse` and go to `/usr/bin/applications/subl-urlhandler.desktop'.
+Now run `metric_fu` in your terminal, go to a section and click a file link. Firefox will ask you what you want to launch the application with, `browse` and go to `/usr/bin/applications/subl-urlhandler.desktop`.
 
 ### Notes / Sources:
 1. [MozillaZine: Register Protocol](http://kb.mozillazine.org/Register_protocol) - Registering a protocol in Firefox
