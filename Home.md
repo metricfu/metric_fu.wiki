@@ -41,7 +41,7 @@ MetricFu::Configuration.run do |config|
 end
 ```
 
-Note: You may also need to configure your browser to handle the custom protocol.
+Note: You may also need to configure your browser to handle the custom protocol. An example for Ubuntu, Firefox, and Sublime can be viewed [here](https://github.com/metricfu/metric_fu/wiki/Custom-Prefix-Configuration-%28Ubuntu,-Sublime,-and-Firefox%29).
 
 ### Integration with Jenkins
 
