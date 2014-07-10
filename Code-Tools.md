@@ -41,6 +41,7 @@
 | checks rails app for missing db indices  | -- | [consistency fail](https://github.com/trptcolin/consistency_fail) | -- |
 | static analysis, linter | -- | [ruby-lint](https://github.com/YorickPeterse/ruby-lint/) | -- |
 | static analysis | -- | [pelusa](https://github.com/codegram/pelusa), rbx only | -- |
+| static analysis | cyclic complexity | [fukuzatsu](https://gitlab.com/coraline/fukuzatsu) | -- |
 | -- | -- | [Git statistics](https://github.com/kevinjalbert/git_statistics) | -- |
 | static analysis | -- | [laser](https://github.com/metricfu/laser) | -- |
 | -- | -- | [discover unused partials](https://github.com/vinibaggio/discover-unused-partials) | -- |
