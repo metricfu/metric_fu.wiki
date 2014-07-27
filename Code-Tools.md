@@ -23,6 +23,7 @@
 | static analysis, security scanner | -- | [brakeman](https://github.com/metricfu/brakeman) | -- |
 | CI build enforcer | coverage, documentation, etc. | [Fudge](https://github.com/Sage/fudge) | -- |
 | static analysis meta tool | code review with support for reek, rubocop,flay, brakeman, rails_best_practices, jshint, spell, git commit analyzer  | [Pronto](https://github.com/mmozuras/pronto) | -- |
+| static analysis meta tool | reek, flay flog, [can be like a private code climate](https://github.com/whitesmith/rubycritic/wiki/Building-your-own-Code-Climate) | [RubyCritic](https://github.com/whitesmith/rubycritic) | -- |
 | multi-tool static analysis | rubocop, cane, reek, flog and flay | [quality](https://github.com/apiology/quality) |  -- |
 | checks gemfile for known vulnerabilities | -- | [holepicker](https://github.com/jsuder/holepicker) | -- |
 | predictive bug finder | mines git history | [bugspots](https://github.com/igrigorik/bugspots) | in consideration |
