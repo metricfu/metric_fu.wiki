@@ -44,11 +44,12 @@
 | static analysis | -- | [pelusa](https://github.com/codegram/pelusa), rbx only | -- |
 | static analysis | cyclic complexity | [fukuzatsu](https://gitlab.com/coraline/fukuzatsu) | -- |
 | -- | -- | [Git statistics](https://github.com/kevinjalbert/git_statistics) | -- |
+| git statistics | -- | [Git Pissed](https://github.com/chrishunt/git-pissed) | -- |
 | static analysis | -- | [laser](https://github.com/metricfu/laser) | -- |
 | -- | -- | [discover unused partials](https://github.com/vinibaggio/discover-unused-partials) | -- |
 | mutation tester | -- | [heckle](https://github.com/metricfu/heckle) | -- |
 | -- | -- | [gauntlet](https://github.com/metricfu/gauntlet) | -- |
-| -- | -- | [repodepot](https://github.com/metricfu/repodepot-ruby) | -- |
+| git/ruby stats | -- | [repodepot](https://github.com/metricfu/repodepot-ruby) | -- |
 | -- | -- | [rails indexes](https://github.com/eladmeidar/rails_indexes) | -- |
 | -- | -- | [hopper](https://github.com/holman/hopper) | -- |
 | -- | -- | [metriks](https://github.com/eric/metriks) | -- |
