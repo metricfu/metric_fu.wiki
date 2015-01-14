@@ -49,7 +49,7 @@
 | -- | -- | [discover unused partials](https://github.com/vinibaggio/discover-unused-partials) | -- |
 | mutation tester | -- | [heckle](https://github.com/metricfu/heckle) | -- |
 | -- | -- | [gauntlet](https://github.com/metricfu/gauntlet) | -- |
-| git/ruby stats | -- | [repodepot](https://github.com/metricfu/repodepot-ruby) | -- |
+| git/ruby stats | -- | [repo depot](https://github.com/metricfu/repodepot-ruby), [video RailsConf 2010](https://www.youtube.com/watch?v=L9ccnRixyMg) | -- |
 | -- | -- | [rails indexes](https://github.com/eladmeidar/rails_indexes) | -- |
 | -- | -- | [hopper](https://github.com/holman/hopper) | -- |
 | -- | -- | [metriks](https://github.com/eric/metriks) | -- |
