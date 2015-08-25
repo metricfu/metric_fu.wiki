@@ -26,7 +26,7 @@
 | static analysis meta tool | reek, flay flog, [can be like a private code climate](https://github.com/whitesmith/rubycritic/wiki/Building-your-own-Code-Climate) | [RubyCritic](https://github.com/whitesmith/rubycritic) | -- |
 | multi-tool static analysis | rubocop, cane, reek, flog and flay | [quality](https://github.com/apiology/quality) |  -- |
 | static analysis, TODO comments | code climate engine | [codeclimate-fixme](https://github.com/codeclimate/codeclimate-fixme) | -- |
-| multi-tool static analysis | -- | reek, rubocop | [ruby-appraiser](https://github.com/simplymeasured/ruby-appraiser) | -- |
+| multi-tool static analysis |  reek, rubocop | [ruby-appraiser](https://github.com/simplymeasured/ruby-appraiser) | -- |
 | code relationships | social graph of Ruby objects | [society](https://github.com/CoralineAda/society) | --
 | checks gemfile for known vulnerabilities | -- | [holepicker](https://github.com/jsuder/holepicker) | -- |
 | predictive bug finder | mines git history | [bugspots](https://github.com/igrigorik/bugspots) | in consideration |
