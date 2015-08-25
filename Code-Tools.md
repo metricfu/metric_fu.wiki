@@ -25,6 +25,7 @@
 | static analysis meta tool | code review with support for reek, rubocop,flay, brakeman, rails_best_practices, jshint, spell, git commit analyzer  | [Pronto](https://github.com/mmozuras/pronto) | -- |
 | static analysis meta tool | reek, flay flog, [can be like a private code climate](https://github.com/whitesmith/rubycritic/wiki/Building-your-own-Code-Climate) | [RubyCritic](https://github.com/whitesmith/rubycritic) | -- |
 | multi-tool static analysis | rubocop, cane, reek, flog and flay | [quality](https://github.com/apiology/quality) |  -- |
+| multi-tool static analysis | -- | reek, rubocop | [ruby-appraiser](https://github.com/simplymeasured/ruby-appraiser) | -- |
 | code relationships | social graph of Ruby objects | [society](https://github.com/CoralineAda/society) | --
 | checks gemfile for known vulnerabilities | -- | [holepicker](https://github.com/jsuder/holepicker) | -- |
 | predictive bug finder | mines git history | [bugspots](https://github.com/igrigorik/bugspots) | in consideration |
